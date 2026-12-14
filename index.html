@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoopCell | Second-Life Battery Modules with Live BMS Telemetry</title>
+  <meta name="description" content="LoopCell develops certified second-life lithium-ion battery modules with real-time BMS telemetry for light EV fleets in Egypt. 40-50% cheaper than new imports.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="dot"></span>LoopCell</a>
+  <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  <nav id="menu">
+    <a href="#problem">Problem</a>
+    <a href="#solution">Solution</a>
+    <a href="#demo">Live Demo</a>
+    <a href="#market">Market</a>
+    <a href="#business">Business</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#team">Team</a>
+    <a class="btn btn-small" href="#contact">Get in touch</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Second-life batteries &middot; Light EV fleets &middot; Egypt</p>
+      <h1>Give good batteries a <em>second life.</em></h1>
+      <p class="lead">We rescue functional lithium-ion cells from e-waste and turn them into certified, drop-in battery modules with real-time BMS telemetry for light EV fleets, at 40&ndash;50% less than new imports.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Request a fleet pilot</a>
+        <a class="btn btn-ghost" href="#demo">See the live dashboard</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="stat"><span class="num">80%</span><span>of discarded Li-ion batteries still hold usable capacity</span></div>
+      <div class="stat"><span class="num">77%</span><span>still end up landfilled or shredded</span></div>
+      <div class="stat"><span class="num">40&ndash;50%</span><span>cheaper than new imported packs</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section id="problem" class="section">
+  <div class="wrap">
+    <h2>The problem</h2>
+    <p class="sub">High power system costs make light EVs unaffordable, while billions of functional lithium-ion cells are discarded as e-waste every year.</p>
+    <div class="cards four">
+      <article class="card"><h3>E-waste recyclers</h3><p>Face thermal runaway fires during compaction and thin margins. Shredding destroys high-value working cells.</p></article>
+      <article class="card"><h3>Urban commuters</h3><p>Batteries make up about 50% of light EV cost, so green transport stays expensive.</p></article>
+      <article class="card"><h3>Fleet operators</h3><p>Brand-new Tier-1 packs can consume up to 40% of vehicle budgets, with long import delays and tariffs.</p></article>
+      <article class="card"><h3>Communities</h3><p>Landfilled electronics leach heavy metals into soil and groundwater.</p></article>
+    </div>
+    <div class="callout">
+      <strong>Why it persists:</strong> recyclers default to mechanical shredding, lack automated tools to test cell health, and e-waste supply chains are siloed from micro-mobility hardware.
+    </div>
+    <p class="source">Source: ACEEE &amp; NREL studies on lithium-ion battery lifecycle and second-life repurposing.</p>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section id="solution" class="section alt">
+  <div class="wrap">
+    <h2>Our solution</h2>
+    <p class="sub">Modular battery packs with BMS telemetry: certified second-life modules with real-time health tracking and drop-in EV compatibility.</p>
+    <div class="cards three">
+      <article class="card"><div class="icon">1</div><h3>Rescue &amp; test</h3><p>We source used cells, then test and grade them so only healthy cells go into a pack.</p></article>
+      <article class="card"><div class="icon">2</div><h3>Assemble with custom BMS</h3><p>Spot-welded modules with our own protection PCB: over-charge, over-temperature and short-circuit cutoffs, plus cell balancing.</p></article>
+      <article class="card"><div class="icon">3</div><h3>Monitor live</h3><p>C/C++ microcontrollers stream data to a Node.js backend and MySQL health database, shown on a web dashboard.</p></article>
+    </div>
+    <ul class="features">
+      <li>Certified second-life modules</li>
+      <li>Real-time health &amp; thermal telemetry</li>
+      <li>Drop-in EV compatibility</li>
+      <li>Automated safety diagnostics</li>
+      <li>Repurposed battery materials</li>
+      <li>Integrated thermal safety tracking</li>
+    </ul>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section id="demo" class="section">
+  <div class="wrap">
+    <h2>Live dashboard preview</h2>
+    <p class="sub">An illustration of the prototype dashboard. Values below are simulated for this demo and mirror the readings from our working 48.2&nbsp;V prototype.</p>
+    <div class="dash" aria-live="off">
+      <div class="dash-top">
+        <span class="pill">LoopCell &middot; Pack ID LC-001</span>
+        <span class="pill live"><i></i> Live (simulated)</span>
+      </div>
+      <div class="tiles">
+        <div class="tile"><small>Battery level</small><b id="soc">78%</b><span>Est. range ~54 km</span></div>
+        <div class="tile"><small>Temperature</small><b id="temp">32.4 &deg;C</b><span id="tempState" class="ok">Normal (&lt; 55&deg;C)</span></div>
+        <div class="tile"><small>Pack voltage</small><b id="volt">48.2 V</b><span>Cells balanced</span></div>
+        <div class="tile safe"><small>Safety status</small><b id="safety">SAFE</b><span>BMS cutoffs active</span></div>
+      </div>
+      <div class="dash-bottom">
+        <div class="chart-box"><small>Pack voltage (V), live feed</small><canvas id="chart" width="640" height="200"></canvas></div>
+        <ul class="checks">
+          <li>Over-charge protection <b>Active</b></li>
+          <li>Over-temp cutoff <b>Active</b></li>
+          <li>Short-circuit cutoff <b>Active</b></li>
+          <li>Cell balancing <b>Active</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="cards two proto">
+      <article class="card"><h3>In the prototype</h3><p>A working battery built from tested used cells, basic heat and over-charge cutoffs, and a web screen showing live battery level and temperature.</p></article>
+      <article class="card"><h3>Coming next</h3><p>Waterproof road-ready casing, official safety certificates, over-the-air updates, mobile alerts, AI lifespan prediction and fleet/billing tools.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section alt">
+  <div class="wrap">
+    <h2>Why fleets choose LoopCell</h2>
+    <div class="cards four">
+      <article class="card"><h3>Functional</h3><p>Cut fleet scaling costs, prevent thermal hazards with telemetry, bypass import delays and simplify assembly.</p></article>
+      <article class="card"><h3>Emotional</h3><p>Peace of mind on fleet safety and fewer surprise battery failures or budget overruns.</p></article>
+      <article class="card"><h3>Social</h3><p>Be seen as an innovative, eco-conscious fleet leader by riders, investors and cities.</p></article>
+      <article class="card"><h3>Macro</h3><p>Less e-waste and toxic pollution, fewer recycling fires, and cheaper urban micro-mobility.</p></article>
+    </div>
+    <h3 class="table-title">How we compare</h3>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Competitor</th><th>Strength</th><th>Weakness</th></tr></thead>
+        <tbody>
+          <tr><td>Shift EV</td><td>Strong funding, local fleet scale</td><td>High cost, uses only new cells</td></tr>
+          <tr><td>E-TRANS</td><td>Local EV packs, established brand</td><td>Costly new cells, no BMS telemetry</td></tr>
+          <tr><td>Gouach</td><td>Modular, repairable smart packs</td><td>High import cost, not in Egypt</td></tr>
+          <tr><td>Connected Energy</td><td>Proven second-life scale</td><td>Focuses on grid, not light EVs</td></tr>
+          <tr class="us"><td>LoopCell</td><td>40&ndash;50% lower cost, live BMS telemetry, local support</td><td>Early stage, certification in progress</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET -->
+<section id="market" class="section">
+  <div class="wrap">
+    <h2>Market opportunity</h2>
+    <div class="market-grid">
+      <div class="rings" role="img" aria-label="TAM, SAM and SOM nested circles">
+        <div class="r1"><span>TAM</span><div class="r2"><span>SAM</span><div class="r3"><span>SOM</span></div></div></div>
+      </div>
+      <div>
+        <ul class="market-list">
+          <li><b>$1.8B</b> <span>TAM &ndash; global market, annually</span></li>
+          <li><b>$45M</b> <span>SAM &ndash; Egypt &amp; neighbouring MENA urban markets (~2.5% of global demand), commercial light EV fleets</span></li>
+          <li><b>$120K</b> <span>SOM &ndash; obtainable in the first 2 years of operations</span></li>
+        </ul>
+        <p>The market is projected to grow at <strong>25.1% CAGR (2026&ndash;2034)</strong>.</p>
+        <p class="source">Source: Fortune Business Insights, 2026.</p>
+      </div>
+    </div>
+    <div class="cards two">
+      <article class="card"><h3>Primary customers</h3><p>Mid-sized urban micro-mobility fleet operators and light EV manufacturers: delivery fleets, e-scooters and EV assemblers in Greater Cairo and Alexandria.</p></article>
+      <article class="card"><h3>Secondary customers</h3><p>Consumer DIY builders and stationary backup storage buyers.</p></article>
+    </div>
+    <div class="callout">
+      <strong>Validated demand:</strong> we interviewed 15 potential users (10 in person, 5 virtual, including delivery riders). All 15 said the problem is important to solve and 7 were dissatisfied with current alternatives. In prototype testing, 9 of 15 liked or loved it.
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS -->
+<section id="business" class="section alt">
+  <div class="wrap">
+    <h2>Business model &amp; unit economics</h2>
+    <p class="sub">Primary: B2B contract model (hardware + warranty &amp; after-sales service). Secondary: e-commerce.</p>
+    <div class="cards four kpis">
+      <article class="card center"><b>$130</b><span>price per battery pack</span></article>
+      <article class="card center"><b>$75</b><span>cost of goods per unit</span></article>
+      <article class="card center"><b>42.3%</b><span>gross margin ($55 per unit)</span></article>
+      <article class="card center"><b>Month 6</b><span>break-even</span></article>
+    </div>
+    <div class="split">
+      <div>
+        <h3>Where each $130 goes</h3>
+        <div class="bars">
+          <div class="bar"><span>Second-life cells</span><i style="--w:26.9%"></i><em>$35</em></div>
+          <div class="bar"><span>Custom BMS &amp; telemetry</span><i style="--w:15.4%"></i><em>$20</em></div>
+          <div class="bar"><span>Enclosure &amp; wiring</span><i style="--w:11.5%"></i><em>$15</em></div>
+          <div class="bar"><span>Consumables &amp; warranty</span><i style="--w:3.8%"></i><em>$5</em></div>
+          <div class="bar gp"><span>Gross profit</span><i style="--w:42.3%"></i><em>$55</em></div>
+        </div>
+      </div>
+      <div>
+        <h3>Year 1 at a glance</h3>
+        <div class="table-wrap">
+          <table>
+            <tbody>
+              <tr><td>Revenue</td><td>$33,359</td></tr>
+              <tr><td>Gross profit</td><td>$14,114</td></tr>
+              <tr><td>Net profit</td><td>$1,902 (5.7% margin)</td></tr>
+              <tr><td>Starting volume</td><td>12 packs in month 1</td></tr>
+              <tr><td>Assumed growth</td><td>10% month over month</td></tr>
+              <tr><td>Seed capital</td><td>$5,000 founder equity</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <h3 class="table-title">Year 1 monthly revenue (USD)</h3>
+    <div class="months" id="months"></div>
+    <p class="source">Figures are early-stage projections based on the assumptions in our venture plan, not guarantees.</p>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap" class="section">
+  <div class="wrap">
+    <h2>12-month roadmap</h2>
+    <ol class="timeline">
+      <li><b>Months 1&ndash;3</b><p>Incorporate, ruggedize the pack, sign 2 fleet pilots.</p><small>3 members &middot; Workshop &middot; $8,270</small></li>
+      <li><b>Months 4&ndash;6</b><p>Run hub demos, pass heat tests, hit break-even.</p><small>4 members &middot; Test rig &middot; $6,755</small></li>
+      <li><b>Months 7&ndash;9</b><p>Sign fleet contracts, add 4 repair-shop partners.</p><small>5 members &middot; QA bench &middot; $8,070</small></li>
+      <li><b>Months 10&ndash;12</b><p>Certify packs, exhibit at EVS Egypt, hit 250+ units.</p><small>6 members &middot; Workspace &middot; $9,820</small></li>
+    </ol>
+    <div class="callout">
+      <strong>Go-to-market:</strong> LinkedIn outreach to fleet managers, Facebook/WhatsApp groups for delivery riders, YouTube BMS safety demos, live demos at delivery hubs, trade shows like EVS Egypt, and referral partnerships with local EV repair shops.
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="section alt">
+  <div class="wrap">
+    <h2>The team</h2>
+    <p class="sub">Electrical &amp; Computer Engineering students at Nile University, Sheikh Zayed.</p>
+    <div class="cards three">
+      <article class="card center"><img class="avatar" src="images/YE.jpg" alt="Yousef Ehab"><h3>Yousef Ehab</h3><p class="role">CTO</p><p>Circuit design</p></article>
+      <article class="card center"><img class="avatar" src="images/AW.jpg" alt="Abdelrahman Wasel"><h3>Abdelrahman Wasel</h3><p class="role">CEO</p><p>Management</p></article>
+      <article class="card center"><img class="avatar" src="images/YE.jpg" alt="Yousef Ehab"><h3>Yousef Ehab</h3><p class="role">CFO</p><p>Finance</p></article>
+    </div>
+    <p class="mentors"><strong>Mentors:</strong> Dr. Mohamed Abbas and Nile University ECE faculty advisors. <strong>Looking for mentors in:</strong> B2B fleet sales, safety compliance, rugged testing and fundraising.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section contact">
+  <div class="wrap narrow">
+    <h2>Run a pilot with us</h2>
+    <p class="sub">Fleet operators, EV assemblers and repair shops: tell us about your fleet and we will get back to you.</p>
+    <form id="form">
+      <label>Name<input name="name" required></label>
+      <label>Company / fleet<input name="company"></label>
+      <label>Email<input type="email" name="email" required></label>
+      <label>How many vehicles do you run?<input name="fleet"></label>
+      <label>Message<textarea name="message" rows="4"></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <p class="note">This opens your email app with the message filled in.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong>LoopCell</strong> &middot; Nile University, Sheikh Zayed</span>
+    <span>Built for the Wadhwani Foundation Venture Viability Analysis</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
