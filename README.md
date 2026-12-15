@@ -1,39 +1,38 @@
-# LoopCell
+LOOPCELL
+Second-life battery modules with live BMS telemetry for light EV fleets.
 
-Second-life battery modules with real-time BMS telemetry for light EV fleets.
-Static website (HTML, CSS, JS) built for the Nile University / Wadhwani Foundation Venture Viability Analysis.
+LoopCell rescues working lithium-ion cells from e-waste and turns them into
+certified, drop-in battery packs with a custom Battery Management System (BMS)
+and real-time health and thermal monitoring. This repository contains the
+LoopCell landing page, built to introduce the product to fleet operators and
+light EV makers in Egypt.
 
-## Files
+Built at Nile University, Sheikh Zayed, as part of the Wadhwani Foundation
+Venture Viability program.
 
-- `index.html`: the whole site
-- `styles.css`: styling
-- `script.js`: menu, revenue chart, simulated live dashboard, contact form
 
-## Before publishing: things to edit
+------------------------------------------------------------------
+WHAT'S ON THE WEBSITE
+------------------------------------------------------------------
+- Hero section with our value proposition and clear calls to action
+- The problem: e-waste and the high cost of new battery packs
+- Our solution, with a photo of the working prototype
+- A live dashboard demo (simulated telemetry, see note below)
+- Key features and benefits
+- How LoopCell compares with the alternatives
+- Who we serve, and what our early user testing showed
+- Roadmap
+- Team and mentors
+- Contact form and contact details
+- Light / dark mode switch (light by default)
 
-1. `script.js`: set `CONTACT_EMAIL` to your real email.
-2. `index.html`: replace `[CFO name]` in the Team section (your deck lists Yousef Ehab twice).
-3. Optional: swap the initials avatars for real photos.
-
-## Host on GitHub Pages
-
-1. Create a new public repository on github.com (for example `loopcell`).
-2. Upload `index.html`, `styles.css`, `script.js` and `README.md` to the root of the repo
-   (use **Add file > Upload files**, then **Commit changes**).
-3. Go to **Settings > Pages**.
-4. Under **Build and deployment**, set **Source** to **Deploy from a branch**,
-   choose branch **main** and folder **/ (root)**, then **Save**.
-5. Wait 1-2 minutes. Your site will be live at `https://YOUR-USERNAME.github.io/loopcell/`.
-
-### Or with the command line
-
-```bash
-git init
-git add .
-git commit -m "LoopCell website"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/loopcell.git
-git push -u origin main
-```
-
-Then enable Pages as in step 3-5 above.
+------------------------------------------------------------------
+GOOD TO KNOW
+------------------------------------------------------------------
+- The live dashboard on the page is a demo with simulated numbers. It shows
+  what the LoopCell dashboard looks like. It is not connected to a real
+  battery pack.
+- The contact form opens the visitor's email app with the message filled in.
+  It does not send messages by itself, so no server is needed. If you want
+  messages delivered directly, connect the form to a form service such as
+  Formspree or Google Forms.
