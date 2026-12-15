@@ -1,9 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-lc-theme="light">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>LoopCell | Second-Life Battery Modules with Live BMS Telemetry</title>
+  <meta name="claude:search" content="Landing page for LoopCell, a startup that turns rescued lithium-ion cells into certified second-life EV battery packs with live BMS telemetry for light EV fleets in Egypt. Visitors read the problem and solution, try a simulated live battery dashboard, meet the team and request a fleet pilot through a contact form. Red and orange design with a navy dashboard. Also known as a second-life battery startup or battery recycling project.">
   <meta name="description" content="LoopCell develops certified second-life lithium-ion battery modules with real-time BMS telemetry for light EV fleets in Egypt. 40-50% cheaper than new imports.">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -16,12 +17,16 @@
     <a href="#problem">Problem</a>
     <a href="#solution">Solution</a>
     <a href="#demo">Live Demo</a>
-    <a href="#market">Market</a>
-    <a href="#business">Business</a>
+    <a href="#market">Customers</a>
     <a href="#roadmap">Roadmap</a>
     <a href="#team">Team</a>
     <a class="btn btn-small" href="#contact">Get in touch</a>
   </nav>
+  <button class="theme-switch" id="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Light / dark mode">
+    <span class="knob"></span>
+    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+  </button>
 </header>
 
 <main id="top">
@@ -36,7 +41,9 @@
       <div class="cta">
         <a class="btn" href="#contact">Request a fleet pilot</a>
         <a class="btn btn-ghost" href="#demo">See the live dashboard</a>
+        <a class="btn btn-ghost" href="mailto:waselabdelrahman@gmail.com?subject=LoopCell%20enquiry">Email us</a>
       </div>
+      <p class="proof">Working prototype built and tested &middot; 15 potential users interviewed &middot; Designed for Egypt&rsquo;s light EV fleets</p>
     </div>
     <div class="hero-card">
       <div class="stat"><span class="num">80%</span><span>of discarded Li-ion batteries still hold usable capacity</span></div>
@@ -69,6 +76,7 @@
   <div class="wrap">
     <h2>Our solution</h2>
     <p class="sub">Modular battery packs with BMS telemetry: certified second-life modules with real-time health tracking and drop-in EV compatibility.</p>
+    <figure class="shot"><img src="images/prototype.jpg" alt="The LoopCell prototype: a battery pack built from used lithium-ion cells with a custom BMS board and a microcontroller on a workshop bench" width="860" height="592"><figcaption><strong>Our working prototype.</strong> Tested used cells, a custom BMS protection board and a live telemetry link, built and tested by our team.</figcaption></figure>
     <div class="cards three">
       <article class="card"><div class="icon">1</div><h3>Rescue &amp; test</h3><p>We source used cells, then test and grade them so only healthy cells go into a pack.</p></article>
       <article class="card"><div class="icon">2</div><h3>Assemble with custom BMS</h3><p>Spot-welded modules with our own protection PCB: over-charge, over-temperature and short-circuit cutoffs, plus cell balancing.</p></article>
@@ -144,75 +152,18 @@
   </div>
 </section>
 
-<!-- MARKET -->
+<!-- CUSTOMERS -->
 <section id="market" class="section">
   <div class="wrap">
-    <h2>Market opportunity</h2>
-    <div class="market-grid">
-      <div class="rings" role="img" aria-label="TAM, SAM and SOM nested circles">
-        <div class="r1"><span>TAM</span><div class="r2"><span>SAM</span><div class="r3"><span>SOM</span></div></div></div>
-      </div>
-      <div>
-        <ul class="market-list">
-          <li><b>$1.8B</b> <span>TAM &ndash; global market, annually</span></li>
-          <li><b>$45M</b> <span>SAM &ndash; Egypt &amp; neighbouring MENA urban markets (~2.5% of global demand), commercial light EV fleets</span></li>
-          <li><b>$120K</b> <span>SOM &ndash; obtainable in the first 2 years of operations</span></li>
-        </ul>
-        <p>The market is projected to grow at <strong>25.1% CAGR (2026&ndash;2034)</strong>.</p>
-        <p class="source">Source: Fortune Business Insights, 2026.</p>
-      </div>
-    </div>
+    <h2>Who we serve</h2>
+    <p class="sub">Built for the people who keep light EVs on the road in Greater Cairo and Alexandria.</p>
     <div class="cards two">
-      <article class="card"><h3>Primary customers</h3><p>Mid-sized urban micro-mobility fleet operators and light EV manufacturers: delivery fleets, e-scooters and EV assemblers in Greater Cairo and Alexandria.</p></article>
-      <article class="card"><h3>Secondary customers</h3><p>Consumer DIY builders and stationary backup storage buyers.</p></article>
+      <article class="card"><h3>Fleet operators &amp; EV makers</h3><p>Mid-sized urban micro-mobility fleet operators and light EV manufacturers: delivery fleets, e-scooters and EV assemblers who need safe, affordable, drop-in power.</p></article>
+      <article class="card"><h3>DIY builders &amp; backup storage</h3><p>Consumer DIY builders and stationary backup storage buyers who want certified second-life cells they can monitor.</p></article>
     </div>
     <div class="callout">
       <strong>Validated demand:</strong> we interviewed 15 potential users (10 in person, 5 virtual, including delivery riders). All 15 said the problem is important to solve and 7 were dissatisfied with current alternatives. In prototype testing, 9 of 15 liked or loved it.
     </div>
-  </div>
-</section>
-
-<!-- BUSINESS -->
-<section id="business" class="section alt">
-  <div class="wrap">
-    <h2>Business model &amp; unit economics</h2>
-    <p class="sub">Primary: B2B contract model (hardware + warranty &amp; after-sales service). Secondary: e-commerce.</p>
-    <div class="cards four kpis">
-      <article class="card center"><b>$130</b><span>price per battery pack</span></article>
-      <article class="card center"><b>$75</b><span>cost of goods per unit</span></article>
-      <article class="card center"><b>42.3%</b><span>gross margin ($55 per unit)</span></article>
-      <article class="card center"><b>Month 6</b><span>break-even</span></article>
-    </div>
-    <div class="split">
-      <div>
-        <h3>Where each $130 goes</h3>
-        <div class="bars">
-          <div class="bar"><span>Second-life cells</span><i style="--w:26.9%"></i><em>$35</em></div>
-          <div class="bar"><span>Custom BMS &amp; telemetry</span><i style="--w:15.4%"></i><em>$20</em></div>
-          <div class="bar"><span>Enclosure &amp; wiring</span><i style="--w:11.5%"></i><em>$15</em></div>
-          <div class="bar"><span>Consumables &amp; warranty</span><i style="--w:3.8%"></i><em>$5</em></div>
-          <div class="bar gp"><span>Gross profit</span><i style="--w:42.3%"></i><em>$55</em></div>
-        </div>
-      </div>
-      <div>
-        <h3>Year 1 at a glance</h3>
-        <div class="table-wrap">
-          <table>
-            <tbody>
-              <tr><td>Revenue</td><td>$33,359</td></tr>
-              <tr><td>Gross profit</td><td>$14,114</td></tr>
-              <tr><td>Net profit</td><td>$1,902 (5.7% margin)</td></tr>
-              <tr><td>Starting volume</td><td>12 packs in month 1</td></tr>
-              <tr><td>Assumed growth</td><td>10% month over month</td></tr>
-              <tr><td>Seed capital</td><td>$5,000 founder equity</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </div>
-    <h3 class="table-title">Year 1 monthly revenue (USD)</h3>
-    <div class="months" id="months"></div>
-    <p class="source">Figures are early-stage projections based on the assumptions in our venture plan, not guarantees.</p>
   </div>
 </section>
 
@@ -221,10 +172,10 @@
   <div class="wrap">
     <h2>12-month roadmap</h2>
     <ol class="timeline">
-      <li><b>Months 1&ndash;3</b><p>Incorporate, ruggedize the pack, sign 2 fleet pilots.</p><small>3 members &middot; Workshop &middot; $8,270</small></li>
-      <li><b>Months 4&ndash;6</b><p>Run hub demos, pass heat tests, hit break-even.</p><small>4 members &middot; Test rig &middot; $6,755</small></li>
-      <li><b>Months 7&ndash;9</b><p>Sign fleet contracts, add 4 repair-shop partners.</p><small>5 members &middot; QA bench &middot; $8,070</small></li>
-      <li><b>Months 10&ndash;12</b><p>Certify packs, exhibit at EVS Egypt, hit 250+ units.</p><small>6 members &middot; Workspace &middot; $9,820</small></li>
+      <li><b>Months 1&ndash;3</b><p>Incorporate, ruggedize the pack, sign 2 fleet pilots.</p></li>
+      <li><b>Months 4&ndash;6</b><p>Run hub demos and pass heat tests.</p></li>
+      <li><b>Months 7&ndash;9</b><p>Sign fleet contracts, add 4 repair-shop partners.</p></li>
+      <li><b>Months 10&ndash;12</b><p>Certify packs and exhibit at EVS Egypt.</p></li>
     </ol>
     <div class="callout">
       <strong>Go-to-market:</strong> LinkedIn outreach to fleet managers, Facebook/WhatsApp groups for delivery riders, YouTube BMS safety demos, live demos at delivery hubs, trade shows like EVS Egypt, and referral partnerships with local EV repair shops.
@@ -251,6 +202,7 @@
   <div class="wrap narrow">
     <h2>Run a pilot with us</h2>
     <p class="sub">Fleet operators, EV assemblers and repair shops: tell us about your fleet and we will get back to you.</p>
+    <div class="contact-row"><a class="btn" href="mailto:waselabdelrahman@gmail.com?subject=LoopCell%20pilot%20enquiry">Email us</a><span>waselabdelrahman@gmail.com</span><span>Nile University, Sheikh Zayed, Egypt</span></div>
     <form id="form">
       <label>Name<input name="name" required></label>
       <label>Company / fleet<input name="company"></label>
