@@ -1,4 +1,5 @@
 LOOPCELL
+------------------------------------------------------------------
 Second-life battery modules with live BMS telemetry for light EV fleets.
 
 LoopCell rescues working lithium-ion cells from e-waste and turns them into
