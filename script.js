@@ -67,7 +67,7 @@ if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 
 // Contact form: opens the visitor's email app (no backend needed on GitHub Pages)
 // TODO: replace with your real email address
-const CONTACT_EMAIL = 'waselabdelrahman@gmail.com';
+const CONTACT_EMAIL = 'waselabdelrahman+loopcell@gmail.com';
 document.getElementById('form').addEventListener('submit', e => {
   e.preventDefault();
   const f = new FormData(e.target);
